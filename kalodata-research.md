@@ -80,3 +80,63 @@ When changing time range, also update the Kalodata filter for time range before 
 If no products pass after all four attempts, report to the user: "No qualifying products found after all filter attempts. Consider broadening the category scope or revisiting the criteria."
 
 ---
+
+## Verification Steps
+
+Run all 4 checks for every product that passes Phase 2. Run them in order. Record pass or fail for each.
+
+---
+
+### Check 1 — AliExpress Supplier
+
+1. Navigate to `https://www.aliexpress.com`
+2. Search for the product by name and keywords
+3. Look for a listing that matches the product (same item, not just similar category)
+
+**Pass:** Matching supplier found. Note the unit price and calculate estimated margin:
+- Estimated margin = $59.99 (midpoint selling price) − AliExpress unit price − estimated shipping
+
+**Fail:** No matching supplier found after a thorough search.
+
+---
+
+### Check 2 — Google Brand Check
+
+1. Search Google for: `[product name] official site` and `[product name] brand`
+2. Review the top 3 organic results (ignore ads)
+
+**Pass:** No official brand `.com`, no trademarked brand page, and no well-known retailer selling it exclusively in the top 3 results.
+
+**Fail:** Top 3 results include an official brand website, a trademarked brand page, or a major retailer that exclusively stocks this as a branded product.
+
+---
+
+### Check 3 — USPTO Trademark Search
+
+1. Navigate to `https://tmsearch.uspto.gov/search/search-information`
+2. Search for the product name and brand name
+3. Look for any **live/active** trademark registrations
+
+**Pass:** No active trademark found for the product or brand name.
+
+**Fail:** An active trademark exists. Note the trademark owner and registration number.
+
+---
+
+### Check 4 — Amazon Price & Saturation Check
+
+1. Navigate to `https://www.amazon.com`
+2. Search for the product by keywords
+3. Identify the **top organic (non-sponsored) result** — this is the benchmark listing
+
+**Price check:**
+- If the top listing price is **≤ $69.99**: Pass — you can sell at $79.99 and still be $10+ above Amazon.
+- If the top listing price is **> $69.99**: Fail — cannot stay within your $49.99–$79.99 AOV and beat Amazon by $10–$20.
+
+**Saturation check:**
+- If the top listing has **≥ 10,000 reviews**: Flag as **Saturated** — recommend skipping even if price passes.
+- If under 10,000 reviews: Pass.
+
+Note the Amazon price and review count in the summary card regardless of outcome.
+
+---
