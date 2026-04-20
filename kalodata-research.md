@@ -140,3 +140,48 @@ Run all 4 checks for every product that passes Phase 2. Run them in order. Recor
 Note the Amazon price and review count in the summary card regardless of outcome.
 
 ---
+
+## Output Format
+
+After completing all 4 verification checks for a product, display this summary card in the terminal:
+
+```
+Product: [Product Name]
+Category: [Kalodata Category]
+Revenue (7d): $XX,XXX
+Qualitative Scores: Evergreen: [H/M/L] | Problem-solving: [H/M/L] | Shipping: [H/M/L]
+─────────────────────────────────────────────────────────────
+[✅/❌] AliExpress: [Found — $XX.XX/unit (est. margin: $XX–$XX)] OR [Not found]
+[✅/❌] Google Brand Check: [No dominant brand found] OR [Brand found: X]
+[✅/❌] USPTO: [No active trademark] OR [Active trademark: X (owner: Y)]
+[✅/❌] Amazon: [Closest listing ~$XX.XX (~X,XXX reviews) — selling at $XX.XX gives $XX above Amazon] OR [Price too close / Saturated]
+─────────────────────────────────────────────────────────────
+VERDICT: [Proceed to evaluation] OR [Skip — reason]
+```
+
+**Verdict logic:**
+- All 4 checks pass → `Proceed to evaluation`
+- Any check fails → `Skip — [specific reason]`
+- Amazon reviews ≥ 10,000 → `Skip — Saturated market (X,XXX reviews on top listing)`
+
+---
+
+## Saving Results
+
+After displaying each summary card, append it to a dated results file. The file path is:
+
+results/results-YYYY-MM-DD.md
+
+Use today's date. If the file already exists, append — do not overwrite.
+
+At the top of the file (only if creating it fresh today), write:
+
+# Kalodata Research Results — YYYY-MM-DD
+
+---
+
+Then append each summary card in full, followed by a blank line.
+
+At the end of the session, tell the user: "Session complete. Results saved to `results/results-YYYY-MM-DD.md`. [N] products evaluated, [X] passed verification."
+
+---
