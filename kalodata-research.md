@@ -25,3 +25,41 @@ Once logged in, navigate to the Kalodata product explorer and apply these filter
 Confirm all three filters are active before starting to scroll.
 
 ---
+
+## Phase 2 — Scroll Categories & Evaluate Products
+
+Scroll through each product category on Kalodata. For every product you see, check it against the criteria below.
+
+### Quantitative Filter (check first)
+
+A product must have **≥ $20,000 revenue in the last 7 days** to proceed. If it doesn't, skip it and continue scrolling.
+
+### Auto-Rejection Rules
+
+Immediately skip any product that is:
+- Ingredient-based (supplements, vitamins, powders)
+- Skincare (serums, moisturisers, creams, toners)
+- Cosmetic (makeup, lipstick, foundation, nail products)
+- Digestible / ingestible (food, drinks, gummies, capsules)
+
+### Qualitative Scoring
+
+For every product that passes the quantitative filter and is not auto-rejected, score it on these three criteria. Use **High**, **Medium**, or **Low**.
+
+| Criterion | High | Medium | Low |
+|---|---|---|---|
+| **Evergreen potential** | Product has multi-year demand, not trend-driven | Some seasonal variation but broadly stable | Clearly fad, trend, or seasonal item |
+| **Solves a problem** | Addresses a specific, obvious pain point | Useful but not solving a clear problem | Purely aesthetic or novelty |
+| **Shipping weight** | Lightweight and compact (e.g. under 2 lbs) | Moderate — manageable but not ideal | Heavy, bulky, or fragile |
+
+**Rule:** If ANY criterion scores **Low**, immediately reject the product. Only products scoring **Medium or above on ALL THREE** proceed to verification.
+
+### What to record for each passing product
+
+Before moving to verification, note:
+- Product name
+- Kalodata category it appeared in
+- Revenue (last 7 days)
+- Your qualitative scores and brief reasoning
+
+---
