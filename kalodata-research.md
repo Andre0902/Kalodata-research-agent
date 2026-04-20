@@ -63,3 +63,20 @@ Before moving to verification, note:
 - Your qualitative scores and brief reasoning
 
 ---
+
+## Phase 3 — Filter Fallback Sequence
+
+If you finish scrolling all categories in Phase 2 and find **zero products** that pass all criteria, adjust the revenue filter and repeat Phase 2. Follow this sequence in order — stop as soon as you find qualifying products:
+
+| Attempt | Time Range | Revenue Filter |
+|---|---|---|
+| 1 (default) | Last 7 days | ≥ $20,000 |
+| 2 | Last 7 days | ≥ $50,000 |
+| 3 | Last 30 days | $100,000–$300,000 |
+| 4 | Last 30 days | $50,000–$300,000 |
+
+When changing time range, also update the Kalodata filter for time range before scrolling. Keep revenue growth rate > 0% and avg unit price $15–$100 unchanged across all attempts.
+
+If no products pass after all four attempts, report to the user: "No qualifying products found after all filter attempts. Consider broadening the category scope or revisiting the criteria."
+
+---
